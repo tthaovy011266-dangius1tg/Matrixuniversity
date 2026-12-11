@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Các loại ma trận | Ma trận &amp; Ứng dụng</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png?v=2">
+  <link rel="shortcut icon" type="image/png" href="assets/images/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png?v=2">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- MathJax: hiển thị công thức ma trận viết bằng LaTeX -->
+  <script>
+    window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+  <!-- ===== MENU (giống hệt nhau ở cả 7 trang) ===== -->
+  <header class="site-header">
+    <a class="logo" href="index.html"><img class="logo-icon" src="assets/images/favicon.png?v=2" alt="" width="30" height="30"> MA TRẬN</a>
+    <button class="menu-toggle" aria-label="Mở menu">☰</button>
+    <nav class="nav">
+      <a href="index.html">Trang chủ</a>
+      <a href="cac-loai-ma-tran.html">Các loại ma trận</a>
+      <a href="phep-toan.html">Phép toán</a>
+      <a href="ung-dung-kinh-te.html">Ứng dụng kinh tế</a>
+      <a href="phong-thi-nghiem.html">Phòng thí nghiệm</a>
+      <a href="kho-luu-tru.html">Kho lưu trữ</a>
+      <a href="tong-ket.html">Tổng kết</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Các loại ma trận</h1>
+    <p class="page-lead">
+      Ma trận là một bảng số (hoặc phần tử) được sắp xếp theo \( m \) hàng và \( n \) cột.
+      Dưới đây là dạng tổng quát và 6 dạng ma trận đặc biệt thường gặp nhất trong kinh tế học.
+    </p>
+
+    <!-- ===== Dạng tổng quát ===== -->
+    <section>
+      <h2>Ma trận dạng tổng quát</h2>
+      <div class="grid-2">
+        <div class="card matrix-card">
+          <h3>Ma trận cỡ 3 × 4</h3>
+          \[
+          A = \begin{pmatrix}
+          a_{11} & a_{12} & a_{13} & a_{14} \\
+          a_{21} & a_{22} & a_{23} & a_{24} \\
+          a_{31} & a_{32} & a_{33} & a_{34}
+          \end{pmatrix}
+          \]
+          <p class="note">3 hàng, 4 cột. \(a_{ij}\) là phần tử nằm ở hàng \(i\), cột \(j\).</p>
+        </div>
+        <div class="card matrix-card">
+          <h3>Ma trận cỡ 5 × 5</h3>
+          \[
+          B = \begin{pmatrix}
+          b_{11} & b_{12} & b_{13} & b_{14} & b_{15} \\
+          b_{21} & b_{22} & b_{23} & b_{24} & b_{25} \\
+          b_{31} & b_{32} & b_{33} & b_{34} & b_{35} \\
+          b_{41} & b_{42} & b_{43} & b_{44} & b_{45} \\
+          b_{51} & b_{52} & b_{53} & b_{54} & b_{55}
+          \end{pmatrix}
+          \]
+          <p class="note">Số hàng bằng số cột nên đây là ma trận vuông cấp 5.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6 dạng đặc biệt ===== -->
+    <section>
+      <h2>Các dạng ma trận đặc biệt</h2>
+      <div class="grid">
+
+        <div class="card matrix-card">
+          <h3>1. Ma trận hàng</h3>
+          <p class="note">Chỉ có 1 hàng (cỡ \(1 \times n\)).</p>
+          \[ \begin{pmatrix} 2 & -1 & 5 & 0 \end{pmatrix} \]
+        </div>
+
+        <div class="card matrix-card">
+          <h3>2. Ma trận cột</h3>
+          <p class="note">Chỉ có 1 cột (cỡ \(m \times 1\)).</p>
+          \[ \begin{pmatrix} 3 \\ 7 \\ -2 \end{pmatrix} \]
+        </div>
+
+        <div class="card matrix-card">
+          <h3>3. Ma trận vuông</h3>
+          <p class="note">Số hàng = số cột (cấp \(n\)).</p>
+          \[ \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9 \end{pmatrix} \]
+        </div>
+
+        <div class="card matrix-card">
+          <h3>4. Ma trận không</h3>
+          <p class="note">Mọi phần tử đều bằng 0. Ký hiệu \(O\).</p>
+          \[ O = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix} \]
+        </div>
+
+        <div class="card matrix-card">
+          <h3>5. Ma trận đơn vị</h3>
+          <p class="note">Là ma trận vuông, các phần tử trên đường chéo chính bằng 1, các phần tử còn lại bằng 0. Ký hiệu \(I\).</p>
+          \[ I_3 = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix} \]
+        </div>
+
+        <div class="card matrix-card">
+          <h3>6. Ma trận đường chéo</h3>
+          <p class="note">Là ma trận vuông, mọi phần tử nằm ngoài đường chéo chính đều bằng 0.</p>
+          \[ D = \begin{pmatrix} 2 & 0 & 0 \\ 0 & -5 & 0 \\ 0 & 0 & 7 \end{pmatrix} \]
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== Công cụ tương tác JavaScript ===== -->
+    <section>
+      <h2>Thực hành: Nhận diện &amp; Khám phá ma trận</h2>
+      <div class="lab-panel" id="matrix-explorer">
+        <div class="lab-header">
+          <p class="note" style="margin-bottom:0">Chọn mẫu ma trận hoặc thay đổi kích thước và các phần tử để hệ thống tự động phân loại:</p>
+          <div class="control-row" style="margin-bottom:0">
+            <label class="form-group">Hàng:
+              <select id="exp-rows" class="select-input">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3" selected>3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+              </select>
+            </label>
+            <label class="form-group">Cột:
+              <select id="exp-cols" class="select-input">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3" selected>3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="preset-bar">
+          <button type="button" class="btn btn-outline btn-sm" data-preset="row">Ma trận hàng</button>
+          <button type="button" class="btn btn-outline btn-sm" data-preset="col">Ma trận cột</button>
+          <button type="button" class="btn btn-outline btn-sm" data-preset="square">Ma trận vuông</button>
+          <button type="button" class="btn btn-outline btn-sm" data-preset="zero">Ma trận không</button>
+          <button type="button" class="btn btn-outline btn-sm" data-preset="identity">Ma trận đơn vị</button>
+          <button type="button" class="btn btn-outline btn-sm" data-preset="diagonal">Ma trận đường chéo</button>
+          <button type="button" class="btn btn-outline btn-sm" data-preset="upper">Tam giác trên</button>
+          <button type="button" class="btn btn-outline btn-sm" data-preset="symmetric">Đối xứng</button>
+        </div>
+
+        <div class="matrix-box" style="display:inline-block;max-width:100%;overflow-x:auto">
+          <div class="matrix-box-title">Nhập phần tử ma trận A</div>
+          <div id="exp-grid"></div>
+        </div>
+
+        <div id="exp-result" class="result-box"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== CHÂN TRANG ===== -->
+  <footer class="site-footer">
+    <p>© 2026 · Nhóm thực hiện · Trường Đại học Luật TP.HCM</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/matrix-lab.js"></script>
+</body>
+</html>

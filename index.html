@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang chủ | Ma trận &amp; Ứng dụng</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png?v=2">
+  <link rel="shortcut icon" type="image/png" href="assets/images/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png?v=2">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- MathJax: hiển thị công thức ma trận viết bằng LaTeX -->
+  <script>
+    window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+  <!-- ===== MENU (giống hệt nhau ở cả 7 trang) ===== -->
+  <header class="site-header">
+    <a class="logo" href="index.html"><img class="logo-icon" src="assets/images/favicon.png?v=2" alt="" width="30" height="30"> MA TRẬN</a>
+    <button class="menu-toggle" aria-label="Mở menu">☰</button>
+    <nav class="nav">
+      <a href="index.html">Trang chủ</a>
+      <a href="cac-loai-ma-tran.html">Các loại ma trận</a>
+      <a href="phep-toan.html">Phép toán</a>
+      <a href="ung-dung-kinh-te.html">Ứng dụng kinh tế</a>
+      <a href="phong-thi-nghiem.html">Phòng thí nghiệm</a>
+      <a href="kho-luu-tru.html">Kho lưu trữ</a>
+      <a href="tong-ket.html">Tổng kết</a>
+    </nav>
+  </header>
+
+  <!-- Banner: đặt ngay sau </header> -->
+  <section class="banner" aria-label="Banner trang chủ">
+    <h1 class="sr-only">MA TRẬN VÀ ỨNG DỤNG TRONG KINH TẾ</h1>
+    <img class="banner-img" src="assets/images/banner.jpg?v=2" alt="Ma trận và ứng dụng trong kinh tế — Từ khái niệm cơ bản đến mô hình cân bằng thị trường và Input–Output">
+    <div class="banner-bar">
+      <div class="banner-actions">
+        <a class="btn btn-accent" href="cac-loai-ma-tran.html">Bắt đầu học ngay</a>
+        <a class="btn btn-banner-outline" href="phep-toan.html">Máy tính ma trận</a>
+        <a class="btn btn-banner-outline" href="phong-thi-nghiem.html">Phòng thí nghiệm quy hoạch</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- Giới thiệu -->
+    <section>
+      <h2>Giới thiệu</h2>
+      <div class="card">
+        <p>
+          Website trình bày có hệ thống các khái niệm nền tảng về ma trận, 7 phép toán cơ bản trên ma trận
+          và các ứng dụng tiêu biểu của ma trận trong phân tích kinh tế: giải hệ phương trình tuyến tính,
+          mô hình cân bằng thị trường, mô hình Input–Output của Leontief và bài toán quy hoạch tuyến tính.
+        </p>
+        <p style="margin-bottom:0">
+          Bên cạnh phần lý thuyết trực quan bằng công thức LaTeX (MathJax) và hệ thống video minh họa,
+          website còn tích hợp các công cụ tính toán và đồ thị tương tác viết bằng JavaScript để người học
+          trực tiếp thử nghiệm số liệu ngay trên trình duyệt.
+        </p>
+      </div>
+    </section>
+
+    <!-- Lộ trình nội dung -->
+    <section>
+      <h2>Lộ trình khám phá nội dung</h2>
+      <div class="grid">
+        <a class="card link-card" href="cac-loai-ma-tran.html">
+          <div class="icon">📐</div>
+          <h3>1. Các loại ma trận</h3>
+          <p class="note">Ma trận tổng quát, 6 dạng ma trận đặc biệt và công cụ nhận diện trực tiếp.</p>
+        </a>
+        <a class="card link-card" href="phep-toan.html">
+          <div class="icon">🧮</div>
+          <h3>2. Phép toán ma trận</h3>
+          <p class="note">Cộng, trừ, nhân vô hướng, nhân hai ma trận, chuyển vị, định thức và nghịch đảo.</p>
+        </a>
+        <a class="card link-card" href="ung-dung-kinh-te.html">
+          <div class="icon">📈</div>
+          <h3>3. Ứng dụng kinh tế</h3>
+          <p class="note">Hệ phương trình tuyến tính, cân bằng thị trường và mô hình Input–Output.</p>
+        </a>
+        <a class="card link-card" href="phong-thi-nghiem.html">
+          <div class="icon">🔬</div>
+          <h3>4. Phòng thí nghiệm</h3>
+          <p class="note">Thực hành quy hoạch tuyến tính 2 biến với biểu đồ miền nghiệm tự động.</p>
+        </a>
+        <a class="card link-card" href="kho-luu-tru.html">
+          <div class="icon">🗂️</div>
+          <h3>5. Kho lưu trữ</h3>
+          <p class="note">Tải file Excel tính toán, báo cáo PDF, slide thuyết trình và danh sách video.</p>
+        </a>
+        <a class="card link-card" href="tong-ket.html">
+          <div class="icon">🎓</div>
+          <h3>6. Tổng kết &amp; Ôn tập</h3>
+          <p class="note">Hệ thống hóa kiến thức, lời cảm ơn, tài liệu tham khảo và trắc nghiệm nhanh.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Video giới thiệu -->
+    <section>
+      <h2>Video giới thiệu</h2>
+      <!-- Khi có link YouTube/Google Drive, thay ô placeholder bên dưới theo hướng dẫn ở Bước 4 trong README.md -->
+      <div class="video-box">
+        <div class="placeholder">
+          <span>🎬 Video đang cập nhật</span>
+          <small>Nhúng iframe YouTube (embed/) hoặc Google Drive (/preview) vào đây</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nhóm thực hiện: 2 ô -->
+    <section>
+      <h2>Nhóm thực hiện</h2>
+      <div class="grid-2">
+        <div class="card member">
+          <img src="assets/images/thanh-vien-1.jpg" alt="Ảnh thành viên Lê Thảo Vy">
+          <h3>Họ và tên: Lê Thảo Vy</h3>
+          <p style="margin-bottom:0">MSSV: 2653401020428</p>
+        </div>
+        <div class="card member">
+          <img src="assets/images/thanh-vien-2.jpg" alt="Ảnh thành viên Ngô Khánh Vy">
+          <h3>Họ và tên: Ngô Khánh Vy</h3>
+          <p style="margin-bottom:0">MSSV: 2653401020430</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== CHÂN TRANG ===== -->
+  <footer class="site-footer">
+    <p>© 2026 · Nhóm thực hiện · Trường Đại học Luật TP.HCM</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

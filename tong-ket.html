@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tổng kết &amp; Lời cảm ơn | Ma trận &amp; Ứng dụng</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png?v=2">
+  <link rel="shortcut icon" type="image/png" href="assets/images/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png?v=2">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- MathJax: hiển thị công thức ma trận viết bằng LaTeX -->
+  <script>
+    window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+  <!-- ===== MENU (giống hệt nhau ở cả 7 trang) ===== -->
+  <header class="site-header">
+    <a class="logo" href="index.html"><img class="logo-icon" src="assets/images/favicon.png?v=2" alt="" width="30" height="30"> MA TRẬN</a>
+    <button class="menu-toggle" aria-label="Mở menu">☰</button>
+    <nav class="nav">
+      <a href="index.html">Trang chủ</a>
+      <a href="cac-loai-ma-tran.html">Các loại ma trận</a>
+      <a href="phep-toan.html">Phép toán</a>
+      <a href="ung-dung-kinh-te.html">Ứng dụng kinh tế</a>
+      <a href="phong-thi-nghiem.html">Phòng thí nghiệm</a>
+      <a href="kho-luu-tru.html">Kho lưu trữ</a>
+      <a href="tong-ket.html">Tổng kết</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Tổng kết</h1>
+    <p class="page-lead">
+      Hệ thống lại các nội dung trọng tâm của chuyên đề Ma trận &amp; Ứng dụng trong Kinh tế,
+      lời cảm ơn, tài liệu tham khảo và phần trắc nghiệm ôn tập nhanh.
+    </p>
+
+    <section class="card">
+      <h2>Những nội dung đã trình bày</h2>
+      <ul style="padding-left:20px;margin-bottom:0">
+        <li>Khái niệm và các loại ma trận (dạng tổng quát \(3 \times 4\), \(5 \times 5\) và 6 dạng đặc biệt)</li>
+        <li>7 phép toán cơ bản trên ma trận (cộng, trừ, nhân vô hướng, nhân hai ma trận, chuyển vị, định thức, nghịch đảo)</li>
+        <li>Ứng dụng trong kinh tế: hệ phương trình tuyến tính \(AX = B\), cân bằng thị trường \(Q_s = Q_d\), mô hình Input–Output (Leontief)</li>
+        <li>Thực hành quy hoạch tuyến tính và mô phỏng tìm phương án tối ưu</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Lời cảm ơn</h2>
+      <p style="margin-bottom:0">
+        Nhóm xin chân thành cảm ơn Thầy/Cô …………… đã tận tình hướng dẫn, truyền đạt kiến thức và tạo điều kiện
+        thuận lợi để nhóm hoàn thành đề tài nghiên cứu và xây dựng website học tập này.
+        Dù đã cố gắng hoàn thiện nội dung và công cụ minh họa, sản phẩm khó tránh khỏi những thiếu sót;
+        nhóm rất mong nhận được ý kiến đóng góp của Thầy/Cô và các bạn.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Tài liệu tham khảo</h2>
+      <ol style="padding-left:20px;margin-bottom:0">
+        <li>Giáo trình Toán cao cấp cho các nhà kinh tế (Phần Đại số tuyến tính) — Trường Đại học Luật TP.HCM / NXB Giáo dục <em>(nhóm cập nhật tên giáo trình cụ thể)</em>.</li>
+        <li>Alpha C. Chiang &amp; Kevin Wainwright, <em>Fundamental Methods of Mathematical Economics</em>, McGraw-Hill.</li>
+        <li>Wassily Leontief, <em>Input–Output Economics</em>, Oxford University Press.</li>
+      </ol>
+    </section>
+
+    <!-- ===== Trắc nghiệm ôn tập nhanh ===== -->
+    <section>
+      <h2>Kiểm tra nhanh kiến thức</h2>
+      <div class="lab-panel" id="quiz-container">
+        <p class="note">Chọn đáp án đúng cho 5 câu hỏi bên dưới rồi bấm <strong>Chấm điểm</strong> để kiểm tra mức độ nắm vững bài học:</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== CHÂN TRANG ===== -->
+  <footer class="site-footer">
+    <p>© 2026 · Nhóm thực hiện · Trường Đại học Luật TP.HCM</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/matrix-lab.js"></script>
+</body>
+</html>

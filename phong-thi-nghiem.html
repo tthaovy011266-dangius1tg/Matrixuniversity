@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phòng thí nghiệm quy hoạch | Ma trận &amp; Ứng dụng</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png?v=2">
+  <link rel="shortcut icon" type="image/png" href="assets/images/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png?v=2">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- MathJax: hiển thị công thức ma trận viết bằng LaTeX -->
+  <script>
+    window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+  <!-- ===== MENU (giống hệt nhau ở cả 7 trang) ===== -->
+  <header class="site-header">
+    <a class="logo" href="index.html"><img class="logo-icon" src="assets/images/favicon.png?v=2" alt="" width="30" height="30"> MA TRẬN</a>
+    <button class="menu-toggle" aria-label="Mở menu">☰</button>
+    <nav class="nav">
+      <a href="index.html">Trang chủ</a>
+      <a href="cac-loai-ma-tran.html">Các loại ma trận</a>
+      <a href="phep-toan.html">Phép toán</a>
+      <a href="ung-dung-kinh-te.html">Ứng dụng kinh tế</a>
+      <a href="phong-thi-nghiem.html">Phòng thí nghiệm</a>
+      <a href="kho-luu-tru.html">Kho lưu trữ</a>
+      <a href="tong-ket.html">Tổng kết</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Phòng thí nghiệm quy hoạch</h1>
+    <p class="page-lead">
+      Thực hành mô hình hóa và giải bài toán <strong>Quy hoạch tuyến tính</strong> (tối đa hóa lợi nhuận hoặc tối thiểu hóa chi phí) bằng phương pháp hình học và công cụ <strong>Excel Solver</strong>.
+    </p>
+
+    <section>
+      <h2>Bài toán minh họa &amp; Video hướng dẫn</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Đề bài thực hành</h3>
+          <p>
+            Mô tả bài toán: Một doanh nghiệp sản xuất 2 sản phẩm \(x_1, x_2\) (nghìn sản phẩm), tìm phương án cho lợi nhuận lớn nhất (<em>nhóm có thể chỉnh sửa lại đề bài theo bài làm thực tế</em>):
+          </p>
+          \[
+            \max Z = 40x_1 + 30x_2
+          \]
+          \[
+            \text{với ràng buộc } \begin{cases}
+              2x_1 + x_2 \le 100 & \text{(giờ gia công)} \\
+              x_1 + x_2 \le 80 & \text{(nguyên liệu)} \\
+              x_1 \le 40 & \text{(nhu cầu tối đa SP 1)} \\
+              x_1 \ge 0,\; x_2 \ge 0
+            \end{cases}
+          \]
+          <p class="note" style="margin-bottom:0">
+            <strong>Gợi ý Excel Solver:</strong> Đặt biến quyết định \(x_1, x_2\) ở 2 ô, tính hàm mục tiêu bằng <code>=SUMPRODUCT(...)</code>, mở <em>Data → Solver</em>, chọn <em>Max</em>, thêm các ràng buộc và chọn phương pháp <em>Simplex LP</em>.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Video hướng dẫn Excel Solver</h3>
+          <p class="note">Hướng dẫn thiết lập bảng tính và chạy Solver cho bài toán quy hoạch tuyến tính.</p>
+          <div class="video-box">
+            <div class="placeholder">
+              <span>🎬 Video đang cập nhật</span>
+              <small>Chèn iframe video giải quy hoạch tuyến tính bằng Excel Solver</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Phòng thí nghiệm tương tác JavaScript ===== -->
+    <section>
+      <h2>Mô phỏng giải Quy hoạch tuyến tính 2 biến</h2>
+      <div class="lab-panel" id="lp-lab">
+        <div class="preset-bar">
+          <button type="button" class="btn btn-outline btn-sm" data-lp-preset="profit">Ví dụ 1: Tối đa hóa lợi nhuận</button>
+          <button type="button" class="btn btn-outline btn-sm" data-lp-preset="cost">Ví dụ 2: Tối thiểu hóa chi phí</button>
+        </div>
+
+        <div class="control-row">
+          <label class="form-group">Mục tiêu:
+            <select id="lp-sense" class="select-input">
+              <option value="max" selected>Tối đa hóa (Max)</option>
+              <option value="min">Tối thiểu hóa (Min)</option>
+            </select>
+          </label>
+          <span style="font-weight:600">Z =</span>
+          <input type="number" step="any" id="lp-c1" class="number-input short" value="40" aria-label="Hệ số c1">
+          <span>x₁ +</span>
+          <input type="number" step="any" id="lp-c2" class="number-input short" value="30" aria-label="Hệ số c2">
+          <span>x₂</span>
+        </div>
+
+        <div id="lp-constraints" class="constraint-list"></div>
+
+        <div class="control-row">
+          <label class="form-group" style="cursor:pointer">
+            <input type="checkbox" id="lp-nonneg" checked>
+            <span>Ràng buộc không âm: x₁ ≥ 0, x₂ ≥ 0</span>
+          </label>
+          <button type="button" class="btn btn-outline btn-sm" id="lp-add-constraint">+ Thêm ràng buộc</button>
+          <button type="button" class="btn btn-primary" id="lp-solve">Giải &amp; Vẽ miền nghiệm</button>
+        </div>
+
+        <div class="grid-2" style="align-items:start">
+          <div id="lp-result" class="result-box" style="margin-top:0"></div>
+          <div class="canvas-wrap" style="margin-top:0">
+            <canvas id="lp-canvas" width="540" height="380"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== CHÂN TRANG ===== -->
+  <footer class="site-footer">
+    <p>© 2026 · Nhóm thực hiện · Trường Đại học Luật TP.HCM</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/matrix-lab.js"></script>
+</body>
+</html>

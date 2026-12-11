@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phép toán ma trận | Ma trận &amp; Ứng dụng</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png?v=2">
+  <link rel="shortcut icon" type="image/png" href="assets/images/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png?v=2">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- MathJax: hiển thị công thức ma trận viết bằng LaTeX -->
+  <script>
+    window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+  <!-- ===== MENU (giống hệt nhau ở cả 7 trang) ===== -->
+  <header class="site-header">
+    <a class="logo" href="index.html"><img class="logo-icon" src="assets/images/favicon.png?v=2" alt="" width="30" height="30"> MA TRẬN</a>
+    <button class="menu-toggle" aria-label="Mở menu">☰</button>
+    <nav class="nav">
+      <a href="index.html">Trang chủ</a>
+      <a href="cac-loai-ma-tran.html">Các loại ma trận</a>
+      <a href="phep-toan.html">Phép toán</a>
+      <a href="ung-dung-kinh-te.html">Ứng dụng kinh tế</a>
+      <a href="phong-thi-nghiem.html">Phòng thí nghiệm</a>
+      <a href="kho-luu-tru.html">Kho lưu trữ</a>
+      <a href="tong-ket.html">Tổng kết</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Phép toán ma trận</h1>
+    <p class="page-lead">
+      7 phép toán cơ bản trên ma trận kèm công thức, video hướng dẫn và máy tính ma trận tương tác trực tiếp ngay bên dưới.
+    </p>
+
+    <section>
+      <h2>Video hướng dẫn 7 phép toán</h2>
+      <div class="grid-2">
+
+        <div class="card">
+          <h3>1. Cộng hai ma trận</h3>
+          <p class="note">Hai ma trận phải cùng cỡ. \( (A+B)_{ij} = a_{ij} + b_{ij} \)</p>
+          <div class="video-box">
+            <div class="placeholder">
+              <span>🎬 Video đang cập nhật</span>
+              <small>Chèn iframe video phép cộng hai ma trận</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>2. Trừ hai ma trận</h3>
+          <p class="note">Hai ma trận phải cùng cỡ. \( (A-B)_{ij} = a_{ij} - b_{ij} \)</p>
+          <div class="video-box">
+            <div class="placeholder">
+              <span>🎬 Video đang cập nhật</span>
+              <small>Chèn iframe video phép trừ hai ma trận</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>3. Nhân ma trận với một số</h3>
+          <p class="note">\( (kA)_{ij} = k \cdot a_{ij} \)</p>
+          <div class="video-box">
+            <div class="placeholder">
+              <span>🎬 Video đang cập nhật</span>
+              <small>Chèn iframe video nhân ma trận với một số</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>4. Nhân hai ma trận</h3>
+          <p class="note">Điều kiện: số cột của \(A\) bằng số hàng của \(B\). \( (AB)_{ij} = \sum_k a_{ik} b_{kj} \)</p>
+          <div class="video-box">
+            <div class="placeholder">
+              <span>🎬 Video đang cập nhật</span>
+              <small>Chèn iframe video phép nhân hai ma trận</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>5. Ma trận chuyển vị</h3>
+          <p class="note">Đổi hàng thành cột: \( (A^T)_{ij} = a_{ji} \)</p>
+          <div class="video-box">
+            <div class="placeholder">
+              <span>🎬 Video đang cập nhật</span>
+              <small>Chèn iframe video ma trận chuyển vị</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>6. Định thức</h3>
+          <p class="note">Chỉ tính được với ma trận vuông. Ví dụ cấp 2: \( \det A = ad - bc \)</p>
+          <div class="video-box">
+            <div class="placeholder">
+              <span>🎬 Video đang cập nhật</span>
+              <small>Chèn iframe video tính định thức</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>7. Ma trận nghịch đảo</h3>
+          <p class="note">Tồn tại khi \( \det A \neq 0 \). Khi đó \( A^{-1} = \frac{1}{\det A}\, C^T \), với \(C\) là ma trận phần bù đại số.</p>
+          <div class="video-box">
+            <div class="placeholder">
+              <span>🎬 Video đang cập nhật</span>
+              <small>Chèn iframe video tìm ma trận nghịch đảo</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== Máy tính ma trận tương tác ===== -->
+    <section>
+      <h2>Máy tính 7 phép toán ma trận</h2>
+      <div class="lab-panel" id="matrix-calculator">
+        <div class="control-row">
+          <label class="form-group">Số thực k =
+            <input type="number" step="any" id="calc-scalar" class="number-input short" value="2">
+          </label>
+          <button type="button" class="btn btn-outline btn-sm" id="calc-sample">Nạp ví dụ mẫu</button>
+          <button type="button" class="btn btn-outline btn-sm" id="calc-random">Tạo số ngẫu nhiên</button>
+        </div>
+
+        <div class="matrix-inputs-wrap">
+          <div class="matrix-box">
+            <div class="matrix-box-title">
+              <span>Ma trận A</span>
+              <span class="control-row" style="margin-bottom:0;gap:6px">
+                <select id="calc-a-rows" class="select-input" aria-label="Số hàng ma trận A">
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3" selected>3</option>
+                  <option value="4">4</option>
+                </select>
+                <span>×</span>
+                <select id="calc-a-cols" class="select-input" aria-label="Số cột ma trận A">
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3" selected>3</option>
+                  <option value="4">4</option>
+                </select>
+              </span>
+            </div>
+            <div id="calc-a-grid"></div>
+          </div>
+
+          <div class="matrix-box">
+            <div class="matrix-box-title">
+              <span>Ma trận B</span>
+              <span class="control-row" style="margin-bottom:0;gap:6px">
+                <select id="calc-b-rows" class="select-input" aria-label="Số hàng ma trận B">
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3" selected>3</option>
+                  <option value="4">4</option>
+                </select>
+                <span>×</span>
+                <select id="calc-b-cols" class="select-input" aria-label="Số cột ma trận B">
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3" selected>3</option>
+                  <option value="4">4</option>
+                </select>
+              </span>
+            </div>
+            <div id="calc-b-grid"></div>
+          </div>
+        </div>
+
+        <div class="op-bar">
+          <button type="button" class="btn btn-primary btn-sm" data-op="add">1. A + B</button>
+          <button type="button" class="btn btn-primary btn-sm" data-op="sub">2. A − B</button>
+          <button type="button" class="btn btn-primary btn-sm" data-op="scale">3. k · A</button>
+          <button type="button" class="btn btn-primary btn-sm" data-op="mul">4. A × B</button>
+          <button type="button" class="btn btn-accent btn-sm" data-op="trans">5. Chuyển vị Aᵀ</button>
+          <button type="button" class="btn btn-accent btn-sm" data-op="det">6. Định thức det(A)</button>
+          <button type="button" class="btn btn-accent btn-sm" data-op="inv">7. Nghịch đảo A⁻¹</button>
+        </div>
+
+        <div id="calc-result" class="result-box">
+          <p class="note" style="margin-bottom:0">Nhập giá trị cho A, B (hoặc dùng ví dụ mẫu) rồi chọn một trong 7 phép toán phía trên để xem kết quả.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== CHÂN TRANG ===== -->
+  <footer class="site-footer">
+    <p>© 2026 · Nhóm thực hiện · Trường Đại học Luật TP.HCM</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/matrix-lab.js"></script>
+</body>
+</html>
